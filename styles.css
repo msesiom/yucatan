@@ -124,7 +124,7 @@ footer{font-size:.8rem;color:color-mix(in oklab,var(--foam) 70%,transparent)}
 html{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .intro-bands{position:fixed;inset:0;z-index:100;display:flex;pointer-events:none}
-.intro-bands span{flex:1;height:100%;clip-path:inset(0)}
+.intro-bands span{flex:1;height:100%;clip-path:inset(0)}.intro-bands span:nth-child(1){background:var(--c1)}.intro-bands span:nth-child(2){background:var(--c2)}.intro-bands span:nth-child(3){background:var(--c3)}.intro-bands span:nth-child(4){background:var(--c4)}.intro-bands span:nth-child(5){background:var(--c5)}.intro-bands span:nth-child(6){background:var(--c6)}.intro-bands span:nth-child(7){background:var(--c7)}.intro-bands{animation:intro-off 0s 6s forwards}@keyframes intro-off{to{visibility:hidden}}@media(prefers-reduced-motion:reduce){.intro-bands{display:none}}
 .caustics{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transform:scale(1.15)}
 .photo-frame{position:relative}
 .photo-tide{position:absolute;inset:0;background:var(--band,var(--bg));pointer-events:none}
