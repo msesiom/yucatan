@@ -176,3 +176,8 @@ html{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
 @media(max-width:767px){.duna-guide{left:12px;bottom:12px;width:84px;height:91px}.duna-guide-bubble{font-size:14px;max-width:min(200px,calc(100vw - 122px))}.duna-guide.route-tight{visibility:hidden}.route-tight .duna-guide-bubble{bottom:0}}
 @media(max-width:320px){.duna-guide-bubble{left:0;bottom:calc(100% + 12px);max-width:min(200px,calc(100vw - 24px));transform-origin:left bottom}.duna-guide-bubble::before{left:25px;bottom:-7px;border:0;border-right:1px solid rgb(11 33 64 / .12);border-bottom:1px solid rgb(11 33 64 / .12)}}
 @media(prefers-reduced-motion:reduce){.duna-guide-bubble{transform:none;transition:opacity .35s}.duna-guide-bubble.visible{transform:none}}
+
+.stay-swap{grid-column:3 / 5;grid-row:2;justify-self:start;font-size:.8rem;opacity:.7;transform:rotate(-2deg)}
+@media (max-width:767px){.stay-swap{grid-column:2;grid-row:4}}
+@media (min-width:768px){.stay-swap{margin-top:-1.4rem}}
+@media (max-width:767px){.stay-row:has(.stay-swap) .stay-count{grid-row:1/5}}
